@@ -1,6 +1,6 @@
 # Mutual Fund Management System (MFMS)
 
-A production-ready, full-stack mutual fund management platform built with Next.js, Supabase, and TypeScript.
+This is my class project, built in the 5th semester., full-stack mutual fund management platform built with Next.js, Supabase, and TypeScript.
 
 ## Features
 
